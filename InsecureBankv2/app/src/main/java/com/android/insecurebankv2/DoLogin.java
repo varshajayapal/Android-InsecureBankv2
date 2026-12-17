@@ -46,7 +46,7 @@ module. This new password can then be used by the user to log in to the account.
 @author Dinesh Shetty
 */
 
-public class DoLogin extends Activity {
+public class DoLogin extends SecureBaseActivity {
 	String responseString = null;
 	//	Stores the username passed by the calling intent
 	String username;
@@ -58,7 +58,7 @@ public class DoLogin extends Activity {
 	public static final String MYPREFS = "mySharedPreferences";
 	String serverip = "";
 	String serverport = "";
-	String protocol = "http://";
+	String protocol = "https://";
 	BufferedReader reader;
 	SharedPreferences serverDetails;
 

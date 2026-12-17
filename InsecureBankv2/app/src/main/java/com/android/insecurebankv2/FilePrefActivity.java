@@ -23,7 +23,7 @@ to which the InsecureBank application has to connect to
 @author Dinesh Shetty
 */
 
-public class FilePrefActivity extends Activity {
+public class FilePrefActivity extends SecureBaseActivity {
 	//	The EditText that stores the user entered server IP address
 	static EditText edit_serverip;
 	//	The EditText that stores the user entered server port number
