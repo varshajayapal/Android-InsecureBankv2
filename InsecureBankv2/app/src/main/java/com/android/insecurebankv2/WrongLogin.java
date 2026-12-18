@@ -11,7 +11,7 @@ import android.widget.Toast;
 The page that the user is redirected to, if the entered credentials are incorrect
 @author Dinesh Shetty
 */
-public class WrongLogin extends Activity {
+public class WrongLogin extends SecureBaseActivity {
 
 	@Override
 	protected void onCreate(Bundle savedInstanceState) {
